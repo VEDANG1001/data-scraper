@@ -9,6 +9,8 @@ Full connectivity check for all pipeline services:
 """
 
 import sys
+sys.stdout.reconfigure(encoding='utf-8')
+
 from config import Config
 
 PASS = "✅  PASS"
